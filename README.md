@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar291005/CA3_1008_file/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0217-contains-duplicate](https://github.com/Pushkar291005/CA3_1008_file/tree/master/0217-contains-duplicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar291005/CA3_1008_file/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Pushkar291005/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/Pushkar291005/CA3_1008_file/tree/master/1929-concatenation-of-array) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Pushkar291005/CA3_1008_file/tree/master/0217-contains-duplicate) |
 | [1512-number-of-good-pairs](https://github.com/Pushkar291005/CA3_1008_file/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -29,4 +31,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar291005/CA3_1008_file/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Pushkar291005/CA3_1008_file/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
